@@ -11,7 +11,6 @@ import {
   Gauge,
   ShieldCheck,
   ArrowRight,
-  Phone,
   CheckCircle2,
 } from "lucide-react";
 import { Section } from "@/components/ui/Section";
@@ -19,7 +18,6 @@ import { Button } from "@/components/ui/Button";
 import { FadeIn } from "@/components/animations/FadeIn";
 import { StaggerChildren, StaggerItem } from "@/components/animations/StaggerChildren";
 import { FAQAccordion } from "@/components/ui/FAQAccordion";
-import { PHONE_DISPLAY, PHONE_TEL } from "@/lib/constants";
 
 export const metadata: Metadata = {
   title: "Rent vs. Buy: Is Spray Foam Rig Rental Right for You?",
@@ -394,15 +392,6 @@ export default function RentVsBuyPage() {
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>
               Get Matched
-            </Button>
-            <Button
-              href={`tel:${PHONE_TEL}`}
-              size="lg"
-              variant="outline"
-              className="border-charcoal-foreground/30 text-charcoal-foreground hover:border-accent hover:text-accent"
-              icon={Phone}
-            >
-              Call {PHONE_DISPLAY}
             </Button>
           </div>
         </FadeIn>
