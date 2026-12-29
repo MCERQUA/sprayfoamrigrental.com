@@ -45,7 +45,7 @@ export default function ContactPage() {
               <span>{HQ_ADDRESS}</span>
             </div>
             <div className="pt-4 border-t border-charcoal-foreground/15 text-sm text-charcoal-foreground/70">
-              Looking for a vetted spray foam contractor?{" "}
+              Looking for a local spray foam contractor?{" "}
               <a href="/get-matched" className="text-accent underline underline-offset-2">
                 Get matched here
               </a>

@@ -378,7 +378,7 @@ export default function WhatToCheckPage() {
             Evaluating Rental Providers Feels Like More Risk Than You Want?
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
-            Get matched with a tech-forward, insured spray foam contractor instead — skip the
+            Get matched with an independent spray foam contractor instead — skip the
             rental research entirely and hand the job to a pro. No cost, no obligation.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">

@@ -3,7 +3,7 @@ export const SITE_NAME = "SprayFoamRigRental";
 export const SITE_URL = "https://sprayfoamrigrental.com";
 
 export const OPERATOR_NAME = "Contractors Choice Agency";
-export const PRIMARY_CTA_LABEL = "Get Matched with a Tech-Forward, Insured Spray Foam Contractor";
+export const PRIMARY_CTA_LABEL = "Get Matched with an Independent Spray Foam Contractor";
 
 export const NAV_LINKS = [
   { label: "Rent vs. Buy", href: "/rent-vs-buy" },

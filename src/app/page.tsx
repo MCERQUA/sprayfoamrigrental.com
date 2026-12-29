@@ -197,7 +197,7 @@ export default function HomePage() {
         <FadeIn className="mx-auto max-w-3xl">
           <CaveatCallout
             title="What This Site Is — and Isn't"
-            description="sprayfoamrigrental.com is an educational resource published by Contractors Choice Agency, an insurance agency. We don't rent, list, or broker spray foam rig equipment. If you'd rather skip the rent-or-buy decision entirely and hire a properly equipped, insured contractor instead, that's the one thing CCA actually does — and it's free to get matched."
+            description="sprayfoamrigrental.com is an educational resource published by Contractors Choice Agency, an insurance agency. We don't rent, list, or broker spray foam rig equipment. If you'd rather skip the rent-or-buy decision entirely and hire a properly equipped contractor instead, that's the one thing CCA actually does — and it's free to get matched."
           />
         </FadeIn>
       </Section>
@@ -207,11 +207,11 @@ export default function HomePage() {
         <FadeIn className="mx-auto max-w-2xl">
           <Info className="mx-auto h-10 w-10 text-accent" />
           <h2 className="mt-4 font-heading text-3xl sm:text-4xl font-semibold text-charcoal-foreground">
-            Get Matched with a Tech-Forward, Insured Spray Foam Contractor
+            Get Matched with an Independent Spray Foam Contractor
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
-            Whether you decide to rent, buy, or hire the work out entirely — if you need an
-            insured spray foam contractor, CCA can match you with one. No cost, no obligation.
+            Whether you decide to rent, buy, or hire the work out entirely — if you need a
+            local spray foam contractor, CCA can match you with one. No cost, no obligation.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button href="/get-matched" size="lg" variant="secondary" icon={ArrowRight}>

@@ -348,7 +348,7 @@ export default function RentVsBuyPage() {
           </p>
           <p className="mt-4 text-muted-foreground leading-relaxed">
             And if renting or buying equipment yourself isn&apos;t actually the move — hiring an
-            already-equipped, insured contractor is a legitimate third option. See the CTA below.
+            already-equipped contractor is a legitimate third option. See the CTA below.
           </p>
         </FadeIn>
       </Section>
@@ -386,7 +386,7 @@ export default function RentVsBuyPage() {
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
             Renting and buying aren&apos;t the only options. If you&apos;d rather skip the
-            equipment decision entirely, CCA can match you with a tech-forward, insured spray
+            equipment decision entirely, CCA can match you with an independent spray
             foam contractor — no cost, no obligation.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">

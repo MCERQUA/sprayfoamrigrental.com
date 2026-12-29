@@ -79,10 +79,10 @@ export default function AboutPage() {
             </FadeIn>
             <FadeIn delay={0.15} className="text-center">
               <Handshake className="mx-auto h-9 w-9 text-primary" />
-              <h3 className="mt-3 font-heading font-semibold text-foreground">Real Accountability</h3>
+              <h3 className="mt-3 font-heading font-semibold text-foreground">Independent Contractors</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                Contractors in CCA&apos;s matching network already carry verified licensing and
-                insurance documentation.
+                CCA can put you in touch with an independent contractor. Who you hire stays your
+                decision.
               </p>
             </FadeIn>
           </div>
@@ -100,13 +100,12 @@ export default function AboutPage() {
               Rent vs. Buy
             </a>
             , some contractors and property owners land on a third option: skip renting or buying
-            equipment altogether and hire a properly equipped, insured contractor instead. That&apos;s
+            equipment altogether and hire a properly equipped contractor instead. That&apos;s
             CCA&apos;s real business —{" "}
             <a href="/get-matched" className="text-primary underline underline-offset-2">
               Get Matched
             </a>{" "}
-            connects you with a vetted contractor from CCA&apos;s network whose license and
-            insurance documentation we&apos;ve already reviewed.
+            connects you with an independent contractor from CCA&apos;s network.
           </p>
         </FadeIn>
       </Section>

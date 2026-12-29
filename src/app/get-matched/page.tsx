@@ -8,15 +8,15 @@ import { LeadForm } from "@/components/forms/LeadForm";
 import { HQ_ADDRESS } from "@/lib/constants";
 
 export const metadata: Metadata = {
-  title: "Get Matched With a Tech-Forward, Insured Spray Foam Contractor",
+  title: "Get Matched With an Independent Spray Foam Contractor",
   description:
-    "Skip the rent-or-buy decision. Get matched with a vetted, insured spray foam contractor from the Contractors Choice Agency network — free, no obligation.",
+    "Skip the rent-or-buy decision. Get matched with an independent spray foam contractor from the Contractors Choice Agency network — free, no obligation.",
   alternates: { canonical: "/get-matched" },
 };
 
 const STEPS = [
   { title: "You Submit", description: "A few quick details about your project and location." },
-  { title: "CCA Reviews & Matches", description: "We match you with a vetted, insured spray foam contractor from our network." },
+  { title: "CCA Reviews & Matches", description: "We match you with an independent spray foam contractor from our network." },
   { title: "The Contractor Contacts You", description: "You decide whether to move forward — no pressure, no obligation." },
 ];
 
@@ -24,7 +24,7 @@ const FAQS = [
   {
     question: "Is this a rental service? Can I rent a rig through Get Matched?",
     answer:
-      "No. Get Matched connects you with an insured spray foam contractor who already owns and operates their own equipment. The rental-education content on this site (Rent vs. Buy, Equipment Types, What to Check) is informational only — sprayfoamrigrental.com and CCA don't rent, list, or broker equipment.",
+      "No. Get Matched connects you with an independent spray foam contractor who already owns and operates their own equipment. The rental-education content on this site (Rent vs. Buy, Equipment Types, What to Check) is informational only — sprayfoamrigrental.com and CCA don't rent, list, or broker equipment.",
   },
   {
     question: "Who is this for?",
@@ -32,9 +32,9 @@ const FAQS = [
       "Property owners or businesses who've decided that hiring a pro makes more sense than renting or buying equipment themselves, and spray foam contractors looking for insurance coverage. Both are welcome to reach out.",
   },
   {
-    question: "What does \"tech-forward, insured\" actually mean?",
+    question: "What does \"independent contractor\" mean?",
     answer:
-      "Every contractor in CCA's network carries verified insurance coverage. \"Tech-forward\" reflects that well-equipped, properly maintained rigs tend to produce more consistent results — it's not a certification, just a quality signal we look for.",
+      "The contractor runs their own business and does not work for CCA. Before you hire anyone, ask to see their license and proof of insurance.",
   },
   {
     question: "Does this cost anything?",
@@ -67,11 +67,11 @@ export default function GetMatchedPage() {
             <Truck className="h-4 w-4 text-accent" /> Free. No obligation.
           </span>
           <h1 className="mt-6 font-heading text-4xl sm:text-5xl font-semibold text-charcoal-foreground">
-            Get Matched With a Tech-Forward, Insured Spray Foam Contractor
+            Get Matched With an Independent Spray Foam Contractor
           </h1>
           <p className="mt-5 text-charcoal-foreground/80 leading-relaxed">
-            Whether renting or buying equipment doesn&apos;t make sense for you, every contractor
-            in our network is licensed, insured, and takes their equipment seriously.
+            If renting or buying equipment doesn&apos;t make sense for you, we can put you in
+            touch with an independent contractor who brings their own.
           </p>
         </FadeIn>
       </Section>
@@ -103,10 +103,10 @@ export default function GetMatchedPage() {
         <FadeIn className="mx-auto max-w-2xl text-center">
           <ul className="inline-flex flex-col gap-2 text-left">
             <li className="flex items-center gap-2 text-sm text-foreground">
-              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> License verified before you ever hear from them
+              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> An independent spray foam contractor contacts you
             </li>
             <li className="flex items-center gap-2 text-sm text-foreground">
-              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> General liability &amp; workers&apos; comp confirmed
+              <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> Ask to see their license and proof of insurance
             </li>
             <li className="flex items-center gap-2 text-sm text-foreground">
               <CheckCircle2 className="h-4 w-4 text-primary shrink-0" /> You still make the final call — no obligation to hire

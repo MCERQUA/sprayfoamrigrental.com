@@ -244,7 +244,7 @@ export default function EquipmentAvailablePage() {
           </h2>
           <p className="mt-4 text-charcoal-foreground/80 leading-relaxed">
             If you&apos;d rather hand the job to a pro than sort through equipment
-            specifications yourself, CCA can match you with an insured spray foam contractor —
+            specifications yourself, CCA can match you with an independent spray foam contractor —
             no cost, no obligation.
           </p>
           <div className="mt-8">
