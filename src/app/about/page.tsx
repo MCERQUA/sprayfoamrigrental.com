@@ -100,7 +100,7 @@ export default function AboutPage() {
               Rent vs. Buy
             </a>
             , some contractors and property owners land on a third option: skip renting or buying
-            equipment altogether and hire a properly equipped contractor instead. That&apos;s
+            equipment altogether and hire an independent contractor instead. That&apos;s
             CCA&apos;s real business —{" "}
             <a href="/get-matched" className="text-primary underline underline-offset-2">
               Get Matched

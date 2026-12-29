@@ -197,7 +197,7 @@ export default function HomePage() {
         <FadeIn className="mx-auto max-w-3xl">
           <CaveatCallout
             title="What This Site Is — and Isn't"
-            description="sprayfoamrigrental.com is an educational resource published by Contractors Choice Agency, an insurance agency. We don't rent, list, or broker spray foam rig equipment. If you'd rather skip the rent-or-buy decision entirely and hire a properly equipped contractor instead, that's the one thing CCA actually does — and it's free to get matched."
+            description="sprayfoamrigrental.com is an educational resource published by Contractors Choice Agency, an insurance agency. We don't rent, list, or broker spray foam rig equipment. If you'd rather skip the rent-or-buy decision entirely and hire an independent contractor instead, that's the one thing CCA actually does — and it's free to get matched."
           />
         </FadeIn>
       </Section>
